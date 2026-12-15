@@ -1,7 +1,3 @@
-# FestiQO Project Workflow
-
-This document describes how the current codebase runs, how its users move through the product, and how to develop, verify, and deploy it. The repository is split into a React/Vite frontend (`frontend/`) and an Express 5/Mongoose API (`backend/`). MongoDB is the system of record.
-
 ## Project at a glance
 
 FestiQO is a college-fest operations platform. It connects public event discovery and participant registration to organizer administration, QR ticket check-in, quizzes and competitions, certificates, and participant communications. It has three authenticated roles—student, volunteer, and admin—plus public visitor and certificate verification experiences.
